@@ -1,19 +1,164 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Learn with Jaco</title>
+  <meta name="description" content="Jaco: extra practice at home in maths, reading, handwriting and typing, alongside the French school curriculum. Not a substitute for school or a teacher. Android, offline, no ads.">
+  <link rel="icon" href="img/jaco_waving.webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="bar">
+  <a class="brand" href="./"><img src="img/jaco_waving.webp" alt=""> Learn with Jaco</a>
+  <button class="lang" id="lang" type="button" aria-label="Français / English"><span data-l="fr">FR</span> · <span data-l="en">EN</span></button>
+</header>
+
 <main>
-  <h1>Learn with Jaco</h1>
-  <p>Une application Android d'entraînement à la maison pour les enfants (maths, lecture, écriture, clavier), en complément de l'école : elle ne remplace ni l'école ni l'enseignant.</p>
-  <p>An Android app for extra practice at home (maths, reading, writing, typing), alongside school: it does not replace school or a teacher.</p>
-  <ul>
-    <li><a href="privacy/">Politique de confidentialité · Privacy policy</a></li>
-  </ul>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>
+        <span lang="en">Learn with Jaco</span>
+        <span lang="fr">Apprendre avec Jaco</span>
+      </h1>
+      <p class="lead" lang="en">Short, playful practice sessions at home in maths, reading, handwriting and typing, alongside what children learn at their French school.</p>
+      <p class="lead" lang="fr">Des petites séances d'entraînement à la maison en maths, lecture, écriture et clavier, en complément de ce que les enfants apprennent à l'école française.</p>
+      <ul class="pills">
+        <li lang="en">Android phones and tablets</li><li lang="fr">Téléphones et tablettes Android</li>
+        <li lang="en">Works offline</li><li lang="fr">Fonctionne sans Internet</li>
+        <li lang="en">No ads, no account</li><li lang="fr">Sans pub, sans compte</li>
+      </ul>
+      <p class="soon"><span lang="en">Coming soon to Google Play</span><span lang="fr">Bientôt sur Google Play</span></p>
+    </div>
+    <img class="hero-jaco" src="img/jaco_waving.webp" alt="Jaco, a green parrot in a graduation cap">
+  </section>
+
+  <section class="why">
+    <h2><span lang="en">Why Jaco?</span><span lang="fr">Pourquoi Jaco ?</span></h2>
+    <div lang="en">
+      <p>Jaco was made by a parent, for children who go to a French school far from France. At home, it is hard to find extra practice that matches what they learn in class: the same Seyès lines and joined-up handwriting, the same way to set out a multiplication, the same words in French.</p>
+      <p>Jaco offers just that, as a supplement to class: a few minutes a day, one level at a time. A level opens only when the one before is mastered, mistakes are explained rather than just marked wrong, and the parent decides which activities each child sees and what their stars can earn.</p>
+    </div>
+    <div lang="fr">
+      <p>Jaco a été créé par un parent, pour des enfants scolarisés à l'école française loin de la France. À la maison, difficile de trouver des exercices qui ressemblent à ce qu'ils font en classe : les mêmes lignes Seyès et la même écriture liée, la même façon de poser une multiplication, les mêmes mots en français.</p>
+      <p>Jaco propose exactement cela, en complément de la classe : quelques minutes par jour, un niveau après l'autre. Un niveau ne s'ouvre que quand le précédent est maîtrisé, les erreurs sont expliquées plutôt que simplement comptées fausses, et le parent choisit les activités de chaque enfant et ce que ses étoiles lui rapportent.</p>
+    </div>
+  </section>
+
+  <section class="notice">
+    <h2><span lang="en">A complement to school, not a replacement</span><span lang="fr">Un complément de l'école, pas un remplacement</span></h2>
+    <p lang="en"><strong>Jaco does not teach new lessons and does not replace school or a teacher.</strong> Children learn at school, with their teacher. Jaco only offers extra practice at home of what they have already seen in class, in short sessions, to build confidence and keep skills fresh.</p>
+    <p lang="fr"><strong>Jaco n'enseigne pas de nouvelles leçons et ne remplace ni l'école ni l'enseignant.</strong> Les enfants apprennent à l'école, avec leur enseignant. Jaco propose seulement un entraînement en plus, à la maison, sur ce qu'ils ont déjà vu en classe, en séances courtes, pour prendre confiance et garder les acquis.</p>
+  </section>
+
+  <section>
+    <h2><span lang="en">What children practise</span><span lang="fr">Ce que les enfants travaillent</span></h2>
+    <div class="cards">
+      <article class="card">
+        <img src="img/maketen.webp" alt="" loading="lazy">
+        <div>
+          <h3><img class="mini" src="img/jaco_chalkboard.webp" alt=""><span lang="en">Mental maths</span><span lang="fr">Calcul mental</span></h3>
+          <p lang="en">Times tables, additions and subtractions against the clock, and “Make a Ten” to add quickly by going through 10.</p>
+          <p lang="fr">Tables, additions et soustractions en temps limité, et le passage de la dizaine pour calculer vite.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/longmult.webp" alt="" loading="lazy">
+        <div>
+          <h3><span lang="en">Written multiplication</span><span lang="fr">Multiplication posée</span></h3>
+          <p lang="en">Two-digit multiplication set out row by row, with the carries, as taught in French classrooms.</p>
+          <p lang="fr">La multiplication à 2 chiffres posée ligne par ligne, avec les retenues, comme en classe.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/fractions.webp" alt="" loading="lazy">
+        <div>
+          <h3><span lang="en">Fractions</span><span lang="fr">Fractions</span></h3>
+          <p lang="en">Compare two fractions, or cut a bar with a finger and colour the fraction. The bars always run from 0 to 2, so “more than one whole” becomes visible.</p>
+          <p lang="fr">Comparer deux fractions, ou couper une barre au doigt et colorier la fraction. Les barres vont toujours de 0 à 2 : on voit ce qui dépasse un entier.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/reading.webp" alt="" loading="lazy" style="object-position: center 62%">
+        <div>
+          <h3><img class="mini" src="img/jaco_book.webp" alt=""><span lang="en">Reading aloud</span><span lang="fr">Lecture à voix haute</span></h3>
+          <p lang="en">Syllables, words, numbers and sentences read aloud. Jaco listens on the device itself and helps with the sounds when a word is hard.</p>
+          <p lang="fr">Syllabes, mots, nombres et phrases lus à voix haute. Jaco écoute directement sur l'appareil et aide sur les sons quand un mot est difficile.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/tracing.webp" alt="" loading="lazy" style="object-position: center 75%">
+        <div>
+          <h3><span lang="en">Handwriting</span><span lang="fr">Écriture</span></h3>
+          <p lang="en">Trace print and joined-up letters and digits on Seyès lines, in the right order and direction, with a guide that gets thinner as the child improves.</p>
+          <p lang="fr">Tracer les lettres scriptes et liées et les chiffres sur lignes Seyès, dans le bon ordre et le bon sens, avec un guide qui s'affine au fil des niveaux.</p>
+        </div>
+      </article>
+      <article class="card wide">
+        <img src="img/typing.webp" alt="" loading="lazy">
+        <div>
+          <h3><img class="mini" src="img/jaco_typing.webp" alt=""><span lang="en">Touch typing</span><span lang="fr">Taper au clavier</span></h3>
+          <p lang="en">With a real keyboard connected, 16 lessons and their assessments teach the right finger for each key: Jaco's feathers show which one to use. Then speed levels, from 10 to 120 words per minute.</p>
+          <p lang="fr">Avec un vrai clavier branché, 16 leçons et leurs évaluations apprennent le bon doigt pour chaque touche : les plumes de Jaco montrent lequel utiliser. Puis des niveaux de vitesse, de 10 à 120 mots par minute.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="parents">
+    <h2><span lang="en">For parents</span><span lang="fr">Pour les parents</span></h2>
+    <div class="shots">
+      <figure><img src="img/home.webp" alt="" loading="lazy"><figcaption><span lang="en">Each child's activities and rewards</span><span lang="fr">Les activités et récompenses de chaque enfant</span></figcaption></figure>
+      <figure><img src="img/stars.webp" alt="" loading="lazy"><figcaption><span lang="en">Stars towards a reward you choose</span><span lang="fr">Des étoiles vers une récompense choisie par vous</span></figcaption></figure>
+      <figure><img src="img/parent.webp" alt="" loading="lazy"><figcaption><span lang="en">A parent area behind a code</span><span lang="fr">Un espace parent protégé par un code</span></figcaption></figure>
+    </div>
+    <ul class="ticks" lang="en">
+      <li>A profile per child, each with its own curriculum: the activities it sees and how many questions per game.</li>
+      <li>Stars, set by you, for scores or practice time, collected towards rewards you decide (screen time, an outing…).</li>
+      <li>Progress and the mistakes to review, level by level.</li>
+      <li>The interface in French or English; the activities stay in French.</li>
+    </ul>
+    <ul class="ticks" lang="fr">
+      <li>Un profil par enfant, chacun avec son plan d'entraînement : les activités proposées et le nombre de questions par partie.</li>
+      <li>Des étoiles, réglées par vous, pour les scores ou le temps de pratique, à collectionner pour des récompenses que vous décidez (temps d'écran, une sortie…).</li>
+      <li>La progression et les erreurs à revoir, niveau par niveau.</li>
+      <li>L'interface en français ou en anglais ; les activités restent en français.</li>
+    </ul>
+  </section>
+
+  <section class="privacy">
+    <img src="img/jaco_presenting.webp" alt="">
+    <div>
+      <h2><span lang="en">Private by design</span><span lang="fr">Respect de la vie privée</span></h2>
+      <p lang="en">Everything stays on the device: no account, no ads, no analytics, nothing sent anywhere. When a child reads aloud, their voice is analysed on the device and never recorded.</p>
+      <p lang="fr">Tout reste sur l'appareil : pas de compte, pas de pub, pas de statistiques, rien n'est envoyé. Quand l'enfant lit à voix haute, sa voix est analysée sur l'appareil et jamais enregistrée.</p>
+      <p><a href="privacy/"><span lang="en">Read the privacy policy</span><span lang="fr">Lire la politique de confidentialité</span></a></p>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <img src="img/jaco_medal.webp" alt="">
+  <p>© 2026 Learn with Jaco · <a href="privacy/"><span lang="en">Privacy</span><span lang="fr">Confidentialité</span></a></p>
+</footer>
+
+<script>
+  // French or English: the visitor's choice, else their browser's language.
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var lang = saved || ((navigator.language || 'en').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en');
+    function apply(l) {
+      document.documentElement.lang = l;
+      document.documentElement.dataset.lang = l;
+      lang = l;
+    }
+    apply(lang);
+    document.getElementById('lang').addEventListener('click', function () {
+      apply(lang === 'fr' ? 'en' : 'fr');
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    });
+  })();
+</script>
 </body>
 </html>

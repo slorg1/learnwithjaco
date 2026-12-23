@@ -20,6 +20,7 @@ by the next publish. Change the pages in the app's repository instead.
 - `index.html`: the home page
 - `privacy/index.html`: the privacy policy
 - `style.css`: the shared style
+- `img/`: Jaco and the app screenshots
 - `404.html`: the page for addresses that do not exist
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
 - `CNAME`: the custom domain
