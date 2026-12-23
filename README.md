@@ -1,7 +1,7 @@
 # Learn with Jaco
 
-The public website of **Jaco**, an Android app with learning activities for children
-(maths, reading, handwriting, touch typing). It is served by GitHub Pages at
+The public website of **Jaco**, an Android app for children's extra practice at home
+(maths, reading, handwriting, touch typing), alongside school. It does not replace school or a teacher. It is served by GitHub Pages at
 <https://learnwithjaco.com/>.
 
 | Page | Address |
