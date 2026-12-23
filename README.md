@@ -2,12 +2,12 @@
 
 The public website of **Jaco**, an Android app with learning activities for children
 (maths, reading, handwriting, touch typing). It is served by GitHub Pages at
-<https://slorg1.github.io/learnwithjaco/>.
+<https://learnwithjaco.com/>.
 
 | Page | Address |
 |---|---|
-| Home | <https://slorg1.github.io/learnwithjaco/> |
-| Privacy policy | <https://slorg1.github.io/learnwithjaco/privacy/> |
+| Home | <https://learnwithjaco.com/> |
+| Privacy policy | <https://learnwithjaco.com/privacy/> |
 
 ## Do not edit here
 
@@ -22,6 +22,7 @@ by the next publish. Change the pages in the app's repository instead.
 - `style.css`: the shared style
 - `404.html`: the page for addresses that do not exist
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
+- `CNAME`: the custom domain
 
 ## License
 
